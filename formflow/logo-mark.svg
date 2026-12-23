@@ -1,0 +1,26 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gold" x1="96" y1="80" x2="416" y2="432" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F6E5B1"/>
+      <stop offset="0.5" stop-color="#D6B46A"/>
+      <stop offset="1" stop-color="#B8873E"/>
+    </linearGradient>
+    <linearGradient id="goldSoft" x1="120" y1="120" x2="392" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F9EBC8"/>
+      <stop offset="1" stop-color="#C69549"/>
+    </linearGradient>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(128 112) rotate(45) scale(420)">
+      <stop offset="0" stop-color="#1B1F2A"/>
+      <stop offset="1" stop-color="#0B0C10"/>
+    </radialGradient>
+  </defs>
+  <rect x="48" y="48" width="416" height="416" rx="88" fill="url(#bg)"/>
+  <rect x="60" y="60" width="392" height="392" rx="80" stroke="url(#gold)" stroke-width="4"/>
+  <g fill="url(#goldSoft)">
+    <rect x="150" y="132" width="76" height="248" rx="22"/>
+    <rect x="150" y="132" width="226" height="64" rx="22"/>
+    <rect x="150" y="230" width="186" height="56" rx="20"/>
+    <rect x="246" y="322" width="138" height="40" rx="18"/>
+  </g>
+  <circle cx="370" cy="168" r="10" fill="#F9EBC8"/>
+</svg>
