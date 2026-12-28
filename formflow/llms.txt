@@ -1,0 +1,28 @@
+# FormFlow
+
+> FormFlow is a free Chrome extension for testers and developers. It fills web forms with realistic test data in one click, records your steps and exports them as a Playwright test.
+
+- Install: https://chromewebstore.google.com/detail/formflow/aikfaephgkinkifdbalpimfiahaddofh
+- Price: free, with no account and no in-app purchases
+- Needs: Chrome 120 or newer
+- Access: only the page on which you use it; it makes no network requests
+- Test data: names, emails, phones, addresses, companies, dates and more, in English, Spanish, French, German, Japanese, Chinese and Arabic
+- Same data again: the same seed gives the same values
+- Limits: it never submits a form and does not fill by itself when a page opens; it exports Playwright tests only
+- Support: formfiller.main@gmail.com
+
+## Guides
+
+- [Form fillers for testing: 7 Chrome extensions compared](https://hseinmoussa.github.io/formflow/blog/form-fillers-for-testing): Fake Filler is the form filler with the most users and is free. Fake Data suits testers who write their own generators, FakerFill and FillKit offer the most languages, and QuickForm repeats values that you recorded. Choose FormFlow when you need the same test data again or want your steps as a Playwright test.
+- [How to fill a web form with test data in Chrome: 3 ways](https://hseinmoussa.github.io/formflow/blog/fill-web-forms-with-test-data): The fastest way is a form filler extension: open the page, click its icon and choose Fill. Without an extension, paste a short script into the browser console. If the same form must be checked after every change, let a Playwright test fill it. All three also work on React forms.
+- [How to record a form as a Playwright test: 3 ways](https://hseinmoussa.github.io/formflow/blog/from-manual-to-playwright): If Playwright is installed, run npx playwright codegen with the address of your form: it writes the test while you click. To record in your normal Chrome, where you are already logged in, use an extension such as FormFlow, which also fills in the test data. The Recorder in Chrome’s developer tools needs an extra tool for Playwright.
+- [How to get the same test data every time with a seed](https://hseinmoussa.github.io/formflow/blog/deterministic-test-data): Use a seed: a short text or number from which a generator starts. The same seed gives the same names, emails and numbers on every computer, so anyone can repeat a bug. Write the seed into the bug report. Dates are the exception, because most generators count them from today.
+- [Why form fillers fail on React forms, and what works](https://hseinmoussa.github.io/formflow/blog/field-detection-modern-ui): React keeps its own copy of every value. A script that only writes into the field changes what you see, not what React knows, so the text disappears or the form says the field is empty. It works when the script uses the browser’s own value setter and then sends an input event.
+- [Which Playwright locator survives a change? 10 tested](https://hseinmoussa.github.io/formflow/blog/selectors-that-survive): A test id survived all 9 changes in our test. Role and label locators broke only when the words on the page changed, and that is a good reason to look at a test. Use a role or label with exact: true for forms in one language, a test id for translated pages, and never the position of a field.
+- [How to test a form with Arabic names and right-to-left text](https://hseinmoussa.github.io/formflow/blog/arabic-form-testing): Fill the form with Arabic test data, not with English values on an Arabic page. Check four things first: the name field accepts Arabic letters, spaces and vowel marks, the phone number keeps its order, Arabic digits are understood, and the email field stays left to right.
+
+## More
+
+- [Documentation](https://hseinmoussa.github.io/formflow/docs)
+- [Changelog](https://hseinmoussa.github.io/formflow/changelog)
+- [Privacy policy](https://ranspendsavvy.github.io/formflow-privacy)

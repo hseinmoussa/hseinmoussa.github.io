@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hseinmoussa.github.io/formflow/sitemap.xml
