@@ -7,6 +7,7 @@
 - Needs: Chrome 120 or newer
 - Access: only the page on which you use it; it makes no network requests
 - Test data: names, emails, phones, addresses, companies, dates and more, in English, Spanish, French, German, Japanese, Chinese and Arabic
+- Finds out what a field is for from its label or its name in the code, in the same 7 languages
 - Same data again: the same seed gives the same values
 - Limits: it never submits a form and does not fill by itself when a page opens; it exports Playwright tests only
 - Support: formfiller.main@gmail.com
